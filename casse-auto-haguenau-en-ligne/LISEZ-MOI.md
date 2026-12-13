@@ -38,3 +38,5 @@ Activez le compte Stripe, remplacez `sk_test_` par la clé `sk_live_`, recréez 
 - Une pièce est réservée dès le début du paiement. Si le client abandonne, elle est remise en vente au bout de 30 minutes.
 - Les photos sont enregistrées dans la base (réduites). Pour un gros catalogue, prévoir Supabase Storage.
 - Un nom de domaine (ex. recylauto-haguenau.fr) se branche dans Netlify > Domain management.
+
+- 
